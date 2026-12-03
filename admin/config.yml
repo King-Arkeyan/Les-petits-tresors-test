@@ -3,9 +3,6 @@ backend:
   repo: King-Arkeyan/Les-petits-tresors
   branch: main
 
-# Pour tester en local avec "npx decap-server" (à retirer une fois en production)
-local_backend: true
-
 locale: fr
 
 media_folder: "assets/img/uploads"

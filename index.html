@@ -1,218 +1,347 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Les petits trésors</title>
     <meta name="description" content="Équipez bébé à Caen : matériel d'occasion sélectionné, vérifié et nettoyé. Économisez et donnez une seconde vie aux articles de bébé.">
     <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/fonts/DM-Sans/dm-sans.css">
+    <link rel="stylesheet" href="./assets/fonts/Fredoka/fredoka.css">
 </head>
 <body>
     <header>
-        <a href="">LOGO</a>
+        <img class="logo" src="./assets/img/logo_sans_baseline_marron.png" alt="">
         <nav>
-            <a href="">Accueil</a>
-            <a href="">La boutique</a>
-            <a href="">Notre offre</a>
-            <a href="">Infos pratiques</a>
+            <a href="#accueil">Accueil</a>
+            <a href="#boutique">La boutique</a>
+            <a href="#offre">Notre offre</a>
+            <a href="#infos">Infos pratiques</a>
         </nav>
+        <p class="hbg">
+            <span></span>
+            <span></span>
+            <span></span>
+        </p>
     </header>
-    <!-- <div class="menu">
-        <a href="#accueil">Accueil</a>
-        <a href="#valeurs">Valeurs</a>
-        <a href="#projets">Projets</a>
-        <a href="#contact">Contact</a>
-    </div> -->
+    <div class="menu">
+        <p class="back">&larr;</p>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#boutique">La boutique</a>
+            <a href="#offre">Notre offre</a>
+            <a href="#infos">Infos pratiques</a>
+        </nav>
+    </div>
     <main>
         <div class="void"></div>
         <section id="accueil">
             <div class="row">
-                <div class="col-6 container">
-                    <h1 data-text="accueil.titre">Les petits trésors</h1>
-                    <p data-text="accueil.texte">Équipez bébé à Caen : matériel d'occasion sélectionné, vérifié et nettoyé. Économisez et donnez une seconde vie aux articles de bébé.</p>
-                    <a href="" class="btn"><span data-text="accueil.bouton">Découvrir l'offre</span> &rarr;</a>
+                <div class="col-6 col-xs-12 container">
+                    <h1>Les petits trésors</h1>
+                    <p>Habillez et gâtez bébé sans vous ruiner : des vêtements de grandes marques, des jouets et des livres d'occasion, triés un par un, de -30 % à -80 %.</p>
+                    <a href="" class="btn">Voir mes trésors</a>
                 </div>
-                <div class="col-6">
-                    <div class="placeholder"></div>
+                <div class="col-6 col-xs-12">
+                    <div class="img-container">
+                        <img class="etoile bleu" src="./assets/img/etoile-bleu.png" alt="">
+                        <img class="etoile jaune" src="./assets/img/etoile-jaune.png" alt="">
+                        <img src="./assets/img/Placeholder.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="histoire">
+            <img src="./assets/img/etoile-rose-clair.png" alt="" class="etoile">
+            <div class="row">
+                <div class="col-6 col-xs-12">
+                    <div class="img-container">
+                        <img src="./assets/img/Placeholder.webp" alt="">
+                    </div>
+                </div>
+                <div class="col-6 col-xs-12">
+                    <h2>Tout est parti de mes  enfants</h2>
+                    <p>Il y a une dizaine d'années, à la naissance de mes enfants, on 
+                        nous a offert énormément de vêtements, de livres et de jouets.
+                    </p>
+                    <p>
+                        Ils grandissaient si vite que beaucoup n'ont presque jamais servi. Ça me 
+                        faisait de la peine de les voir dormir au fond d'un placard… Alors j'ai eu envie 
+                        de leur offrir une deuxième vie, et d'en faire profiter d'autres familles.
+                    </p>
+                    <p>
+                        C'est comme ça qu'est née la boutique.
+                    </p>
+                    <p>
+                        <b>Dorothée</b>
+                    </p>
                 </div>
             </div>
         </section>
         <section id="boutique">
-            <h2 data-text="boutique.titre">La boutique</h2>
+            <h2>La boutique</h2>
             <div class="row">
-                <div class="col-6">
-                    <div class="placeholder"></div>
+                <div class="col-6 col-xs-12">
+                    <div class="img-container">
+                        <img src="./assets/img/etoile-rose.png" alt="" class="etoile">
+                        <img src="./assets/img/Placeholder.webp" alt="">
+                    </div>
                 </div>
-                <div class="col-6 container">
-                    <p data-text="boutique.texte">Chez Les petits trésors, à Caen, nous donnons une seconde vie aux vêtements, jouets et livres des tout-petits. Chaque article est sélectionné avec soin, vérifié et en bon état, pour que vous équipiez votre enfant avec de la qualité sans vous ruiner</p>
-                    <ul data-list="boutique.points">
-                        <li>Des articles triés et en bon état</li>
-                        <li>Des prix doux pour les familles</li>
-                        <li>Un dépôt-vente simple</li>
-                    </ul>
+                <div class="col-6 col-xs-12">
+                    <p>Au 36 rue Nicolas Oresme, je sélectionne pour vous des 
+                        vêtements, des jouets et des livres d'occasion pour les tout-
+                        petits. Chaque article est trié, vérifié et présenté propre et 
+                        complet. Vous voyez, vous touchez, et vous prenez tout de suite.
+                    </p>
+                    <div class="tag white">
+                        <img src="./assets/img/pictos-heart.png" alt="" class="picto">
+                        <p><b>Des grandes marques</b> à petit prix, de -30 % à -80 %</p>
+                    </div>
+                    <div class="tag white">
+                        <img src="./assets/img/pictos-refresh.png" alt="" class="picto">
+                        <p><b>Rachat immédiat</b> des affaires devenues trop petites</p>
+                    </div>
+                    <div class="tag white">
+                        <img src="./assets/img/pictos-leaf.png" alt="" class="picto">
+                        <p><b>Des créations de créatrices locales</b>, pièces uniques à offrir</p>
+                    </div>
                 </div>
             </div>
         </section>
         <section id="offre">
             <div class="container">
-                <h2 data-text="offre.titre">Notre offre</h2>
-                <p data-text="offre.intro">Dépôt-vente de jouets, vêtements et livres sélectionnés avec soin pour le bonheur des petits</p>
-                <div class="row" data-list="offre.cartes">
-                    <div class="col-4">
-                        <div class="placeholder"></div>
-                        <h3 data-field="titre">Vêtements</h3>
-                        <p data-field="texte">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                        <a href="">Plus d'infos &rarr;</a>
+                <h2>Mes petits trésors</h2>
+                <p>Des vêtements, des jouets et des livres d'occasion, que je choisis avec soin pour le bonheur des petits.</p>
+                <div class="row">
+                    <div class="col-4 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <div class="line">
+                            <h3>Vêtements</h3>
+                            <p class="tag blue">De 0 à 3 ans</p>
+                        </div>
+                        <a href="">Voir les vêtements &rarr;</a>
                     </div>
-                    <div class="col-4">
-                        <div class="placeholder"></div>
-                        <h3 data-field="titre">Jouets</h3>
-                        <p data-field="texte">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                        <a href="">Plus d'infos &rarr;</a>
+                    <div class="col-4 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <div class="line">
+                            <h3>Jouets</h3>
+                            <p class="tag yellow">Jusqu'à 5 ans</p>
+                        </div>
+                        <a href="">Voir les jouets &rarr;</a>
                     </div>
-                    <div class="col-4">
-                        <div class="placeholder"></div>
-                        <h3 data-field="titre">Livres</h3>
-                        <p data-field="texte">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                        <a href="">Plus d'infos &rarr;</a>
+                    <div class="col-4 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <div class="line">
+                            <h3>Livres</h3>
+                           <p class="tag pink">Jusqu'au CP</p>
+                        </div>
+                        <a href="">Voir les livres &rarr;</a>
                     </div>
                 </div>
-                <p data-text="offre.note">Dépôt-vente : pas de fast-fasion, objets en bon état</p>
             </div>
         </section>
+        <section id="slider">
+        </section>
         <section id="vetements">
+            <img src="./assets/img/etoile-bleu-clair.png" alt="" class="etoile">
             <div class="container">
-                <h2 data-text="vetements.titre">Vêtements</h2>
-                <p>Tailles : <span data-text="vetements.tailles">[naissance - 36 mois]</span></p>
-                <p data-text="vetements.texte">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
-                <div class="row" data-list="vetements.articles">
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Bodies et pyjamas]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                <div class="line">
+                    <img class="icon" src="./assets/img/body.png" alt="">
+                    <h2>Vêtements</h2>
+                    <P class="tag blue">De 0 à 3 ans</P>
+                </div>
+                <p>Des grandes marques de qualité, que je trie et contrôle une par une. Les tailles changent vite : je renouvelle le stock chaque semaine.</p>
+                <div class="row">
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Bodies et pyjamas</p>
+                        <p>0-24 mois</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Ensembles]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Ensembles</p>
+                        <p>3-36 mois</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Manteaux]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Manteaux</p>
+                        <p>6-36 mois</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Accessoires]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Accessoires</p>
+                        <p>Bonnets, chaussons</p>
                     </div>
                 </div>
             </div>
         </section>
         <section id="jouets">
+            <img src="./assets/img/etoile-jaune-clair.png" alt="" class="etoile">
             <div class="container">
-                <h2 data-text="jouets.titre">Jouets</h2>
-                <p>Tailles : <span data-text="jouets.tailles">[naissance - 36 mois]</span></p>
-                <p data-text="jouets.texte">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
-                <div class="row" data-list="jouets.articles">
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Bodies et pyjamas]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                <div class="line">
+                    <img class="icon" src="./assets/img/voiture.png" alt="">
+                    <h2>Jouets</h2>
+                    <P class="tag yellow">Jusqu'à 5 ans</P>
+                </div>
+                <p>Des jouets complets et propres, beaucoup en bois. En hiver, ce sont mes meilleures ventes !</p>
+                <div class="row">
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Jouets d'éveil</p>
+                        <p>0-18 mois</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Ensembles]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Peluches</p>
+                        <p>Tout âge</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Manteaux]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Jeux de construction</p>
+                        <p>2-5 ans</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Accessoires]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Jeux de société</p>
+                        <p>3-5 ans</p>
                     </div>
                 </div>
             </div>
         </section>
         <section id="livres">
+            <img src="./assets/img/etoile-rose-clair.png" alt="" class="etoile">
             <div class="container">
-                <h2 data-text="livres.titre">Livres</h2>
-                <p>Tailles : <span data-text="livres.tailles">[naissance - 36 mois]</span></p>
-                <p data-text="livres.texte">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
-                <div class="row" data-list="livres.articles">
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Bodies et pyjamas]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                <div class="line">
+                    <img class="icon" src="./assets/img/livre.png" alt="">
+                    <h2>Livres</h2>
+                    <P class="tag pink">Jusqu'au CP</P>
+                </div>
+                <p>Des livres en bon état pour accompagner chaque âge, des premiers imagiers aux premières  lectures.</p>
+                <div class="row">
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Livres d'éveil</p>
+                        <p>0-2 ans</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Ensembles]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Albums illustrés</p>
+                        <p>2-6 ans</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Manteaux]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Contes</p>
+                        <p>3-6 ans</p>
                     </div>
-                    <div class="col-3">
-                        <div class="placeholder"></div>
-                        <p data-field="nom">[Accessoires]</p>
-                        <p><span data-field="prix">[Prix]</span> - <span data-field="taille">[Taille / âge]</span></p>
+                    <div class="col-3 col-sm-6 col-xs-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
+                        <p>Premières lectures</p>
+                        <p>5-7 ans</p>
                     </div>
                 </div>
             </div>
         </section>
         <section id="infos">
+            <img class="etoile" src="./assets/img/etoile-maron.png" alt="">
             <div class="container">
-                <h2>Infos pratiques</h2>
-                <p>Adresse : <br>
-                    <span data-text="infos.adresse" data-multiline>36 Rue Nicolas Oresme<br>14000 Caen</span></p>
+                <h2>Passez me voir !</h2>
+                <p>Je vous accueille du lundi au samedi, et je réponds  aussi par téléphone et sur Instagram.</p>
                 <div class="row">
-                    <div class="col-6">
-                        <div class="placeholder"></div>
+                    <div class="col-6 col-sm-12">
+                        <div class="img-container">
+                            <img src="./assets/img/Placeholder.webp" alt="">
+                        </div>
                     </div>
-                    <div class="col-6">
-                        <p>Horaires</p>
-                        <div class="calendar" data-list="infos.horaires">
-                            <div class="horaires">
-                                <p data-field="jour">Mardi</p>
-                                <p data-field="heures">10h00 - 18h00</p>
+                    <div class="col-6 col-sm-12">
+                        <div class="box">
+                            <div class="line">
+                                <img src="./assets/img/pictos-clock.png" alt="" class="picto blue">
+                                <h3>Horaires</h3>
                             </div>
                             <div class="horaires">
-                                <p data-field="jour">Mercredi</p>
-                                <p data-field="heures">10h00 - 17h00</p>
-                            </div>
-                            <div class="horaires">
-                                <p data-field="jour">Jeudi</p>
-                                <p data-field="heures">10h00 - 18h00</p>
-                            </div>
-                            <div class="horaires">
-                                <p data-field="jour">Vendredi</p>
-                                <p data-field="heures">10h00 - 18h00</p>
-                            </div>
-                            <div class="horaires">
-                                <p data-field="jour">Samedi</p>
-                                <p data-field="heures">10h00 - 18h00</p>
+                                <div class="line">
+                                    <p>Lundi</p>
+                                    <p><b>14h - 18h</b></p>
+                                </div>
+                                <span class="dash"></span>
+                                <div class="line">
+                                    <p>Mardi</p>
+                                    <p><b>10h - 18h</b></p>
+                                </div>
+                                <span class="dash"></span>
+                                <div class="line">
+                                    <p>Mercredi</p>
+                                    <p><b>10h - 17h</b></p>
+                                </div>
+                                <span class="dash"></span>
+                                <div class="line">
+                                    <p>Jeudi</p>
+                                    <p><b>10h - 18h</b></p>
+                                </div>
+                                <span class="dash"></span>
+                                <div class="line">
+                                    <p>Vendredi</p>
+                                    <p><b>10h - 18h</b></p>
+                                </div>
+                                <span class="dash"></span>
+                                <div class="line">
+                                    <p>Samedi</p>
+                                    <p><b>10h - 14h</b></p>
+                                </div>
                             </div>
                         </div>
-                        <p>Contact</p>
-                        <p data-text="infos.telephone">06 73 84 61 05</p>
-                        <p><a data-link="infos.facebook">Facebook</a></p>
-                        <p><a data-link="infos.instagram">Instagram</a></p>
+                        <div class="box">
+                            <div class="line">
+                                <img src="./assets/img/pictos-phone.png" alt="" class="picto yellow">
+                                <h3>Me contacter</h3>
+                            </div>
+                            <div class="contact">
+                                <p>06 73 84 61 05</p>
+                                <span class="dash"></span>
+                                <a href="">lespetitstresors@gmail.com</a>
+                                <span class="dash"></span>
+                                <a href="">Instagram - @lespetitstresorscaen</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div> 
         </section>
     </main>
     <footer>
-        <p>©2026 Les petits trésors - Mentions légales</p>
+        <img class="logo" src="./assets/img/logo_sans_baseline_beige.png" alt="">
+        <p>© 2026 Les petits trésors - Mentions légales</p>
     </footer>
 </body>
-<script src="./assets/js/content.js"></script>
 <script src="./assets/js/script.js"></script>
 </html>

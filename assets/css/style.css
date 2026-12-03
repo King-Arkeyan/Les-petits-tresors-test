@@ -1,0 +1,417 @@
+/* ==========================================================
+   Les petits trésors – feuille de style
+   Couleurs et typographies de la charte graphique
+   ========================================================== */
+
+:root {
+  --marron: #4C3629;
+  --marron-texte: #6B5444;
+  --creme: #EFE8DA;
+  --beige-clair: #F7F2E9;
+  --bordure: #DDD0BC;
+  --bleu: #77C0F2;
+  --jaune: #FCC556;
+  --rose: #F47DB9;
+  --rose-fonce: #D9468F;
+  --titre: 'Fredoka', sans-serif;
+  --texte: 'DM Sans', Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--marron);
+  font-family: var(--texte);
+  font-size: 17px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--marron); }
+a:hover { color: #2E1F16; }
+
+h1, h2, h3 {
+  font-family: var(--titre);
+  font-weight: 600;
+  margin: 0;
+}
+h1 { font-size: 76px; line-height: 1.05; }
+h2 { font-size: 46px; line-height: 1.05; }
+h3 { font-size: 24px; line-height: 1.2; }
+
+p { margin: 0; }
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--marron);
+  color: var(--creme);
+  padding: 10px 16px;
+  z-index: 100;
+}
+.skip:focus { left: 10px; }
+
+:focus-visible { outline: 3px solid var(--bleu); outline-offset: 3px; }
+
+/* ---------- Mise en page ---------- */
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+section {
+  position: relative;
+  overflow: hidden;
+  padding: 120px 7vw;
+}
+
+.bg-creme { background: var(--creme); }
+.bg-clair { background: var(--beige-clair); }
+.bg-marron { background: var(--marron); color: var(--creme); }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+
+.line { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+
+.intro { margin: 12px 0 0; font-size: 19px; color: var(--marron-texte); }
+.lead { font-size: 20px; }
+
+/* ---------- Boutons et étiquettes ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 50px;
+  padding: 0 28px;
+  border: 2px solid var(--marron);
+  border-radius: 999px;
+  background: var(--marron);
+  color: var(--creme);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s, color .2s;
+}
+.btn:hover { background: #2E1F16; border-color: #2E1F16; color: var(--creme); }
+.btn-outline { background: transparent; color: var(--marron); }
+.btn-outline:hover { background: var(--marron); color: var(--creme); }
+.btn-small { min-height: 44px; padding: 0 22px; }
+
+.tag {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.tag.blue { background: var(--bleu); }
+.tag.yellow { background: var(--jaune); }
+.tag.pink { background: var(--rose); }
+
+/* ---------- Étoiles décoratives ---------- */
+
+.etoile {
+  position: absolute;
+  height: auto;
+  aspect-ratio: 1148 / 1178;
+  pointer-events: none;
+}
+
+.e-hero-jaune { width: 110px; right: -26px; top: -34px; transform: rotate(12deg); fill: var(--jaune); }
+.e-hero-bleu { width: 54px; right: 90px; top: -30px; fill: var(--bleu); }
+.e-histoire { width: 340px; left: -110px; top: 70px; transform: rotate(-16deg); fill: var(--rose); opacity: .3; }
+.e-boutique { width: 70px; left: -20px; bottom: -24px; transform: rotate(-14deg); fill: var(--rose); }
+.e-vetements { width: 300px; right: -230px; top: -154px; transform: rotate(14deg); fill: var(--bleu); opacity: .35; z-index: -1; }
+.e-jouets { width: 300px; left: -84px; top: 153px; transform: rotate(-74deg); fill: #F3D27E; opacity: .35; }
+.e-livres { width: 300px; right: -70px; top: 377px; transform: rotate(-136deg); fill: var(--rose-fonce); opacity: .35; }
+.e-infos { width: 360px; left: -108px; bottom: -39px; transform: rotate(18deg); fill: #7A5E4C; opacity: .4; }
+
+/* ---------- En-tête ---------- */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--creme);
+  border-bottom: 1.5px solid var(--bordure);
+}
+
+header nav {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 14px 7vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+header .logo { height: 26px; width: auto; }
+
+header .links { display: flex; align-items: center; gap: 30px; flex-wrap: wrap; }
+header .links a:not(.btn) { text-decoration: none; font-weight: 500; }
+
+.hbg {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.hbg span { display: block; width: 28px; height: 3px; border-radius: 3px; background: var(--marron); }
+
+/* Menu mobile */
+.menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: min(320px, 85%);
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--creme);
+  box-shadow: -8px 0 24px rgba(76, 54, 41, .15);
+  z-index: 20;
+  transition: right .25s ease;
+}
+.menu.show { right: 0; }
+.menu .back {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  font-size: 28px;
+  background: none;
+  border: 0;
+  color: var(--marron);
+  cursor: pointer;
+}
+.menu nav { display: flex; flex-direction: column; gap: 22px; }
+.menu nav a { font-family: var(--titre); font-weight: 600; font-size: 26px; text-decoration: none; }
+
+/* ---------- Accueil ---------- */
+
+.hero { grid-template-columns: 1fr 1.05fr; gap: 72px; }
+.hero .lead { max-width: 30em; margin: 22px 0 30px; }
+.btns { display: flex; gap: 14px; flex-wrap: wrap; }
+.hero-img { position: relative; aspect-ratio: 4 / 3.4; }
+.hero-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 28px; }
+
+/* ---------- Mon histoire ---------- */
+
+.histoire { grid-template-columns: .85fr 1.15fr; gap: 80px; }
+.histoire .arche {
+  width: 100%;
+  max-width: 400px;
+  justify-self: center;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 55% 50%;
+  border-radius: 200px 200px 32px 32px;
+}
+.histoire h2 { margin-bottom: 22px; }
+.histoire p + p { margin-top: 16px; }
+.histoire .signature { margin-top: 22px; font-family: var(--titre); font-size: 26px; }
+
+/* ---------- La boutique ---------- */
+
+.boutique { margin-top: 36px; }
+.boutique-img { position: relative; }
+.boutique-img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; }
+
+.atouts { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
+.atouts li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.atouts img { width: 34px; height: 34px; object-fit: contain; flex: none; }
+
+/* ---------- Mes petits trésors ---------- */
+
+.cartes { margin-top: 44px; }
+.carte { background: var(--creme); border-radius: 28px; padding: 16px 16px 26px; }
+.carte img { width: 100%; height: 190px; object-fit: cover; border-radius: 20px; margin-bottom: 18px; }
+.carte .line { padding: 0 8px; }
+.carte a { display: inline-block; margin: 14px 8px 0; font-weight: 700; text-decoration: none; }
+
+/* ---------- Les marques (bandeau qui défile) ---------- */
+
+#marques { padding: 90px 0; }
+#marques .container { padding: 0 7vw; max-width: calc(1080px + 14vw); text-align: center; }
+#marques h2 { font-size: 40px; }
+#marques .intro { color: var(--creme); opacity: .85; }
+
+.slider {
+  margin-top: 44px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.slider-piste {
+  display: flex;
+  gap: 28px;
+  width: max-content;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  animation: defile 28s linear infinite;
+}
+
+.slider-piste li {
+  width: 220px;
+  height: 120px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px 28px;
+  border-radius: 24px;
+  background: var(--beige-clair);
+}
+.slider-piste img { max-height: 100%; max-width: 100%; width: auto; object-fit: contain; }
+
+/* La piste contient 2 fois les logos : on la décale de la moitié, puis on recommence */
+@keyframes defile {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 14px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slider-piste { animation: none; flex-wrap: wrap; justify-content: center; width: auto; padding: 0 7vw; }
+  .slider-piste li[aria-hidden="true"] { display: none; }
+  .slider { -webkit-mask-image: none; mask-image: none; }
+}
+
+/* ---------- Vêtements, jouets, livres ---------- */
+
+.univers .titre { justify-content: flex-start; gap: 18px; }
+.univers .icon { width: 68px; height: auto; }
+.univers .intro { margin: 20px 0 34px; max-width: 54em; font-size: 18px; color: var(--marron); }
+
+.produits { position: relative; }
+.produits img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 24px; }
+.produits .nom { margin-top: 12px; font-weight: 700; }
+.produits .age { color: var(--marron-texte); font-size: 15px; }
+
+/* ---------- Infos pratiques ---------- */
+
+.infos-titre { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+.infos-titre p { max-width: 26em; color: var(--marron-texte); }
+
+.infos { grid-template-columns: 1.25fr 1fr; gap: 28px; margin-top: 40px; align-items: stretch; }
+
+.plan { position: relative; min-height: 560px; border-radius: 28px; overflow: hidden; background: #F3ECDF; }
+.plan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.adresse {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 18px 22px;
+  border-radius: 20px;
+  background: var(--creme);
+  box-shadow: 0 8px 20px rgba(76, 54, 41, .12);
+  line-height: 1.5;
+}
+.adresse b { font-size: 18px; }
+.adresse a { font-weight: 700; text-decoration: none; }
+
+.boxes { display: flex; flex-direction: column; gap: 28px; }
+.box { background: var(--beige-clair); border-radius: 28px; padding: 28px 30px; }
+.box h3 { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.picto {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.picto img { width: 24px; height: 24px; object-fit: contain; }
+.picto.blue { background: var(--bleu); }
+.picto.yellow { background: var(--jaune); }
+
+.horaires { margin: 0; }
+.horaires div { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px dashed var(--bordure); }
+.horaires dt { margin: 0; }
+.horaires dd { margin: 0; font-weight: 700; }
+.horaires .ferme { border-bottom: 0; color: #8A7463; }
+.horaires .ferme dd { color: var(--rose-fonce); }
+
+.box p + p { margin-top: 6px; }
+.box p a { text-decoration: none; }
+.box p.last { margin-bottom: 22px; }
+
+/* ---------- Pied de page ---------- */
+
+footer { background: var(--marron); color: var(--creme); padding: 36px 7vw; }
+footer .container { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+footer .logo { height: 34px; width: auto; }
+
+/* ==========================================================
+   Responsive
+   ========================================================== */
+
+@media (max-width: 1050px) {
+  header .links { display: none; }
+  .hbg { display: flex; }
+  h1 { font-size: 60px; }
+}
+
+@media (max-width: 880px) {
+  section { padding: 80px 6vw; }
+  .grid-2, .grid-3, .hero, .histoire, .infos { grid-template-columns: 1fr; gap: 32px; }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  h1 { font-size: 52px; }
+  h2 { font-size: 38px; }
+  #marques h2 { font-size: 32px; }
+  .plan { min-height: 420px; }
+  .e-histoire, .e-jouets, .e-livres, .e-vetements { width: 200px; }
+}
+
+@media (max-width: 520px) {
+  body { font-size: 16px; }
+  h1 { font-size: 42px; }
+  h2 { font-size: 32px; }
+  .lead, .intro { font-size: 17px; }
+  .grid-4 { gap: 16px; }
+  .produits img { border-radius: 18px; }
+  .slider-piste li { width: 170px; height: 96px; padding: 16px 20px; }
+  .box { padding: 24px 22px; }
+}
+
+/* Lien du pied de page */
+footer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+footer a:hover { text-decoration: none; }
+
+/* Page Mentions légales */
+.legal .container { max-width: 760px; }
+.legal h1 { font-size: clamp(40px, 6vw, 60px); margin-bottom: 40px; }
+.legal h2 { font-size: 26px; margin: 40px 0 12px; }
+.legal p { margin-bottom: 12px; }
+.legal a:not(.btn) { color: var(--marron); text-decoration: underline; text-underline-offset: 3px; }
+.legal .retour { margin-top: 48px; }

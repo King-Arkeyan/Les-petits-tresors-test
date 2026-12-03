@@ -1,0 +1,127 @@
+backend:
+  name: github
+  repo: King-Arkeyan/Les-petits-tresors
+  branch: main
+
+# Pour tester en local avec "npx decap-server" (à retirer une fois en production)
+local_backend: true
+
+locale: fr
+
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+collections:
+  - name: "site"
+    label: "Contenu du site"
+    editor:
+      preview: false
+    files:
+      - label: "Page du site"
+        name: "contenu"
+        file: "assets/data/content.json"
+        fields:
+          - label: "Accueil"
+            name: "accueil"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Texte d'introduction", name: "texte", widget: "text" }
+              - { label: "Texte du bouton", name: "bouton", widget: "string" }
+
+          - label: "La boutique"
+            name: "boutique"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Texte", name: "texte", widget: "text" }
+              - label: "Points forts"
+                name: "points"
+                widget: "list"
+                field: { label: "Point", name: "point", widget: "string" }
+
+          - label: "Notre offre"
+            name: "offre"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Introduction", name: "intro", widget: "text" }
+              - label: "Cartes"
+                name: "cartes"
+                widget: "list"
+                summary: "{{fields.titre}}"
+                fields:
+                  - { label: "Titre", name: "titre", widget: "string" }
+                  - { label: "Texte", name: "texte", widget: "text" }
+              - { label: "Note de bas de section", name: "note", widget: "string" }
+
+          - label: "Vêtements"
+            name: "vetements"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Tailles", name: "tailles", widget: "string" }
+              - { label: "Texte", name: "texte", widget: "text" }
+              - label: "Articles"
+                name: "articles"
+                widget: "list"
+                summary: "{{fields.nom}}"
+                fields:
+                  - { label: "Nom", name: "nom", widget: "string" }
+                  - { label: "Prix", name: "prix", widget: "string" }
+                  - { label: "Taille / âge", name: "taille", widget: "string" }
+
+          - label: "Jouets"
+            name: "jouets"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Tailles", name: "tailles", widget: "string" }
+              - { label: "Texte", name: "texte", widget: "text" }
+              - label: "Articles"
+                name: "articles"
+                widget: "list"
+                summary: "{{fields.nom}}"
+                fields:
+                  - { label: "Nom", name: "nom", widget: "string" }
+                  - { label: "Prix", name: "prix", widget: "string" }
+                  - { label: "Taille / âge", name: "taille", widget: "string" }
+
+          - label: "Livres"
+            name: "livres"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Tailles", name: "tailles", widget: "string" }
+              - { label: "Texte", name: "texte", widget: "text" }
+              - label: "Articles"
+                name: "articles"
+                widget: "list"
+                summary: "{{fields.nom}}"
+                fields:
+                  - { label: "Nom", name: "nom", widget: "string" }
+                  - { label: "Prix", name: "prix", widget: "string" }
+                  - { label: "Taille / âge", name: "taille", widget: "string" }
+
+          - label: "Infos pratiques"
+            name: "infos"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Adresse", name: "adresse", widget: "text", hint: "Une ligne par ligne d'adresse" }
+              - label: "Horaires"
+                name: "horaires"
+                widget: "list"
+                summary: "{{fields.jour}}"
+                fields:
+                  - { label: "Jour", name: "jour", widget: "string" }
+                  - { label: "Heures", name: "heures", widget: "string" }
+              - { label: "Téléphone", name: "telephone", widget: "string" }
+              - { label: "Lien Facebook", name: "facebook", widget: "string", required: false, hint: "Adresse complète, commençant par https://" }
+              - { label: "Lien Instagram", name: "instagram", widget: "string", required: false, hint: "Adresse complète, commençant par https://" }

@@ -1,0 +1,209 @@
+{
+  "accueil": {
+    "titre": "Les petits trésors",
+    "texte": "Habillez et gâtez bébé sans vous ruiner : des vêtements de grandes marques, des jouets et des livres d’occasion, triés un par un, de −30 % à −80 %.",
+    "bouton": "Voir mes trésors",
+    "image": "/assets/img/photos/hero-portant.jpg",
+    "image_alt": "Petits vêtements colorés sur un portant de la boutique"
+  },
+  "histoire": {
+    "titre": "Tout est parti de mes enfants",
+    "intro": "Il y a une dizaine d’années, à la naissance de mes enfants, on nous a offert énormément de vêtements, de livres et de jouets.",
+    "texte": "Ils grandissaient si vite que beaucoup n’ont presque jamais servi. Ça me faisait de la peine de les voir dormir au fond d’un placard… Alors j’ai eu envie de leur offrir une deuxième vie, et d’en faire profiter d’autres familles.\n\nC’est comme ça qu’est née la boutique.",
+    "signature": "Dorothée",
+    "image": "/assets/img/photos/histoire-createurs.jpg",
+    "image_alt": "Capes pour enfant de la créatrice Carotte & Potiron sur un portant"
+  },
+  "boutique": {
+    "titre": "La boutique",
+    "texte": "Au 36 rue Nicolas Oresme, je sélectionne pour vous des vêtements, des jouets et des livres d’occasion pour les tout-petits. Chaque article est trié, vérifié et présenté propre et complet. Vous voyez, vous touchez, et vous repartez tout de suite.",
+    "image": "/assets/img/photos/boutique-interieur.jpg",
+    "image_alt": "Intérieur de la boutique avec ses portants de vêtements et ses étagères de livres",
+    "points": [
+      {
+        "picto": "coeur",
+        "gras": "Des grandes marques",
+        "texte": "à petit prix, de −30 % à −80 %"
+      },
+      {
+        "picto": "rachat",
+        "gras": "Rachat immédiat",
+        "texte": "des affaires devenues trop petites"
+      },
+      {
+        "picto": "feuille",
+        "gras": "Des créations de créatrices locales",
+        "texte": ", pièces uniques à offrir"
+      }
+    ]
+  },
+  "tresors": {
+    "titre": "Mes petits trésors",
+    "intro": "Des vêtements, des jouets et des livres d’occasion, que je choisis avec soin pour le bonheur des petits."
+  },
+  "marques": {
+    "titre": "Les marques que vous trouverez en boutique",
+    "intro": "Des grandes marques de qualité, à une fraction du prix du neuf.",
+    "logos": [
+      {
+        "nom": "Petit Bateau",
+        "logo": "/assets/img/marques/petit-bateau.png"
+      },
+      {
+        "nom": "Jacadi",
+        "logo": "/assets/img/marques/jacadi.png"
+      },
+      {
+        "nom": "Tape à l’œil",
+        "logo": "/assets/img/marques/tape-a-loeil.png"
+      },
+      {
+        "nom": "Tartine et Chocolat",
+        "logo": "/assets/img/marques/tartine-et-chocolat.png"
+      },
+      {
+        "nom": "Vertbaudet",
+        "logo": "/assets/img/marques/vertbaudet.png"
+      }
+    ]
+  },
+  "vetements": {
+    "titre": "Vêtements",
+    "ages": "De 0 à 3 ans",
+    "intro": "Des grandes marques de qualité, que je trie et contrôle une par une. Les tailles changent vite : je renouvelle le stock chaque semaine.",
+    "carte_image": "/assets/img/photos/offre-vetements.jpg",
+    "carte_alt": "Vêtements d’enfant colorés sur un portant en bois",
+    "articles": [
+      {
+        "nom": "Bodies et pyjamas",
+        "age": "0–24 mois",
+        "image": "/assets/img/photos/bodies.jpg",
+        "alt": "Bébé endormi en body blanc"
+      },
+      {
+        "nom": "Ensembles",
+        "age": "3–36 mois",
+        "image": "/assets/img/photos/ensembles.jpg",
+        "alt": "Petite fille en robe en jean et legging à pois"
+      },
+      {
+        "nom": "Manteaux",
+        "age": "6–36 mois",
+        "image": "/assets/img/photos/manteaux.jpg",
+        "alt": "Enfant en manteau, bonnet et écharpe dans les feuilles d’automne"
+      },
+      {
+        "nom": "Accessoires",
+        "age": "Bonnets, chaussons",
+        "image": "/assets/img/photos/accessoires.jpg",
+        "alt": "Enfant qui rit sous un bonnet et une écharpe en laine verte"
+      }
+    ]
+  },
+  "jouets": {
+    "titre": "Jouets",
+    "ages": "Jusqu’à 5 ans",
+    "intro": "Des jouets complets et propres, beaucoup en bois. En hiver, ce sont mes meilleures ventes !",
+    "carte_image": "/assets/img/photos/offre-jouets.jpg",
+    "carte_alt": "Peluches, boulier et jouets colorés",
+    "articles": [
+      {
+        "nom": "Jouets d’éveil",
+        "age": "0–18 mois",
+        "image": "/assets/img/photos/eveil.jpg",
+        "alt": "Main de bébé qui attrape un jouet d’éveil suspendu"
+      },
+      {
+        "nom": "Peluches",
+        "age": "Tout âge",
+        "image": "/assets/img/photos/peluches.jpg",
+        "alt": "Caisse en bois remplie de peluches"
+      },
+      {
+        "nom": "Jeux de construction",
+        "age": "2–5 ans",
+        "image": "/assets/img/photos/construction.jpg",
+        "alt": "Enfant qui empile des blocs en bois colorés"
+      },
+      {
+        "nom": "Jeux de société",
+        "age": "3–5 ans",
+        "image": "/assets/img/photos/jeux-societe.jpg",
+        "alt": "Enfant qui joue à un jeu de cueillette de cerises"
+      }
+    ]
+  },
+  "livres": {
+    "titre": "Livres",
+    "ages": "Jusqu’au CP",
+    "intro": "Des livres en bon état pour accompagner chaque âge, des premiers imagiers aux premières lectures.",
+    "carte_image": "/assets/img/photos/offre-livres.jpg",
+    "carte_alt": "Livres pour tout-petits posés sur un parquet",
+    "articles": [
+      {
+        "nom": "Livres d’éveil",
+        "age": "0–2 ans",
+        "image": "/assets/img/photos/livres-eveil.jpg",
+        "alt": "Bébé qui tourne les pages d’un livre en tissu"
+      },
+      {
+        "nom": "Albums illustrés",
+        "age": "2–6 ans",
+        "image": "/assets/img/photos/albums.jpg",
+        "alt": "Enfants qui lisent des albums illustrés"
+      },
+      {
+        "nom": "Contes",
+        "age": "3–6 ans",
+        "image": "/assets/img/photos/contes.jpg",
+        "alt": "Livres de contes classiques posés sur une table"
+      },
+      {
+        "nom": "Premières lectures",
+        "age": "5–7 ans",
+        "image": "/assets/img/photos/premieres-lectures.jpg",
+        "alt": "Albums pour enfants rangés sur une étagère"
+      }
+    ]
+  },
+  "infos": {
+    "titre": "Passez me voir !",
+    "texte": "Je vous accueille du lundi au samedi, et je réponds aussi par téléphone et sur Instagram.",
+    "adresse": "36 rue Nicolas Oresme",
+    "ville": "14000 Caen · quartier Beaulieu",
+    "horaires": [
+      {
+        "jour": "Lundi",
+        "heures": "14h – 18h"
+      },
+      {
+        "jour": "Mardi",
+        "heures": "10h – 18h"
+      },
+      {
+        "jour": "Mercredi",
+        "heures": "10h – 17h"
+      },
+      {
+        "jour": "Jeudi",
+        "heures": "10h – 18h"
+      },
+      {
+        "jour": "Vendredi",
+        "heures": "10h – 18h"
+      },
+      {
+        "jour": "Samedi",
+        "heures": "10h – 14h"
+      },
+      {
+        "jour": "Dimanche",
+        "heures": "Fermé"
+      }
+    ],
+    "telephone": "06 73 84 61 05",
+    "email": "lespetitstresors@gmail.com",
+    "instagram": "https://www.instagram.com/lespetitstresorscaen/",
+    "instagram_nom": "@lespetitstresorscaen"
+  }
+}

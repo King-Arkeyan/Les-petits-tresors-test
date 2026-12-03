@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les petits trésors</title>
+    <meta name="description" content="Les petits trésors, boutique de seconde main pour bébés et enfants à Caen : vêtements de grandes marques, jouets et livres d'occasion, triés un par un, de -30 % à -80 %.">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+    <link rel="stylesheet" href="./assets/fonts/DM-Sans/dm-sans.css">
+    <link rel="stylesheet" href="./assets/fonts/Fredoka/fredoka.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- Étoile de la charte, réutilisée partout avec <use href="#etoile"> -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="etoile" viewBox="0 0 1148 1178">
+            <path d="M737.0 1168.9C769.4 1163.7 796.7 1141.2 806.5 1111.6C811.1 1097.8 811.6 1089.6 809.7 1058.8C808.8 1043.8 804.4 971.3 799.9 897.7C795.3 821.9 792.1 763.5 792.6 763.1C793.1 762.6 859.6 736.3 940.5 704.5C1021.4 672.7 1091.0 645.0 1095.2 642.8C1142.0 618.7 1154.6 554.1 1120.6 512.0C1111.7 500.9 1099.0 491.9 1085.0 486.7C1081.4 485.3 1009.2 466.4 924.5 444.5C839.8 422.6 770.4 404.6 770.2 404.4C770.0 404.3 768.3 379.0 766.4 348.3C764.5 317.6 760.1 244.8 756.5 186.5C749.4 68.9 749.7 72.2 741.5 55.5C730.9 33.9 710.2 17.4 685.5 10.9C674.0 7.8 653.7 7.8 642.5 10.9C624.9 15.6 608.6 26.1 598.2 39.5C595.0 43.4 554.2 106.8 507.5 180.3L422.5 314.0 L419.5 313.5C417.9 313.2 347.8 295.2 263.8 273.5C175.6 250.6 107.5 233.5 102.6 232.9C66.6 228.5 29.5 251.0 15.1 285.9C9.9 298.3 8.6 305.4 8.6 319.5C8.6 338.3 13.4 353.6 23.8 368.0C26.0 371.0 73.1 428.4 128.4 495.5C225.9 613.8 228.9 617.5 227.4 619.7C201.8 658.9 55.7 889.7 53.3 894.8C45.4 911.7 43.3 933.3 47.9 950.5C60.0 996.0 105.4 1024.5 149.5 1014.6C154.4 1013.5 216.2 989.7 307.4 953.7C452.5 896.7 457.4 894.8 458.9 896.6C542.8 998.9 662.5 1143.2 667.4 1147.7C685.7 1164.8 712.2 1172.9 737.0 1168.9Z"/>
+        </symbol>
+    </svg>
+
+    <a class="skip" href="#contenu">Aller au contenu</a>
+
+    <header>
+        <nav aria-label="Navigation principale">
+            <a href="#accueil"><img class="logo" src="./assets/img/logo_sans_baseline_marron.png" alt="Les petits trésors, accueil"></a>
+            <div class="links">
+                <a href="#mon-histoire">Mon histoire</a>
+                <a href="#la-boutique">La boutique</a>
+                <a href="#mes-tresors">Mes trésors</a>
+                <a href="#infos-pratiques">Infos pratiques</a>
+                <a href="#contact" class="btn btn-small">Me contacter</a>
+            </div>
+            <button class="hbg" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="menu" id="menu">
+        <button class="back" type="button" aria-label="Fermer le menu">&larr;</button>
+        <nav aria-label="Navigation mobile">
+            <a href="#mon-histoire">Mon histoire</a>
+            <a href="#la-boutique">La boutique</a>
+            <a href="#mes-tresors">Mes trésors</a>
+            <a href="#infos-pratiques">Infos pratiques</a>
+            <a href="#contact">Me contacter</a>
+        </nav>
+    </div>
+
+    <main id="contenu">
+        <!-- ACCUEIL -->
+        <section id="accueil" class="bg-creme">
+            <div class="container grid-2 hero">
+                <div>
+                    <h1 data-cms="accueil.titre">Les petits trésors</h1>
+                    <p class="lead" data-cms="accueil.texte">Habillez et gâtez bébé sans vous ruiner : des vêtements de grandes marques, des jouets et des livres d’occasion, triés un par un, de −30 % à −80 %.</p>
+                    <div class="btns">
+                        <a href="#mes-tresors" class="btn" data-cms="accueil.bouton">Voir mes trésors</a>
+                        <a href="#contact" class="btn btn-outline">Me contacter</a>
+                    </div>
+                </div>
+                <div class="hero-img">
+                    <img data-cms-img="accueil.image" data-cms-alt="accueil.image_alt" src="./assets/img/photos/hero-portant.jpg" alt="Petits vêtements colorés sur un portant de la boutique">
+                    <svg class="etoile e-hero-jaune" aria-hidden="true"><use href="#etoile"/></svg>
+                    <svg class="etoile e-hero-bleu" aria-hidden="true"><use href="#etoile"/></svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- MON HISTOIRE -->
+        <section id="mon-histoire" class="bg-clair">
+            <svg class="etoile e-histoire" aria-hidden="true"><use href="#etoile"/></svg>
+            <div class="container grid-2 histoire">
+                <img class="arche" data-cms-img="histoire.image" data-cms-alt="histoire.image_alt" src="./assets/img/photos/histoire-createurs.jpg" alt="Capes pour enfant de la créatrice Carotte &amp; Potiron sur un portant">
+                <div>
+                    <h2 data-cms="histoire.titre">Tout est parti de mes enfants</h2>
+                    <p class="lead" data-cms="histoire.intro">Il y a une dizaine d’années, à la naissance de mes enfants, on nous a offert énormément de vêtements, de livres et de jouets.</p>
+                    <div data-cms-paragraphes="histoire.texte"><p>Ils grandissaient si vite que beaucoup n’ont presque jamais servi. Ça me faisait de la peine de les voir dormir au fond d’un placard… Alors j’ai eu envie de leur offrir une deuxième vie, et d’en faire profiter d’autres familles.</p>
+                    <p>C’est comme ça qu’est née la boutique.</p></div>
+                    <p class="signature" data-cms="histoire.signature">Dorothée</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LA BOUTIQUE -->
+        <section id="la-boutique" class="bg-creme">
+            <div class="container">
+                <h2 data-cms="boutique.titre">La boutique</h2>
+                <div class="grid-2 boutique">
+                    <div class="boutique-img">
+                        <img data-cms-img="boutique.image" data-cms-alt="boutique.image_alt" src="./assets/img/photos/boutique-interieur.jpg" alt="Intérieur de la boutique avec ses portants de vêtements et ses étagères de livres">
+                        <svg class="etoile e-boutique" aria-hidden="true"><use href="#etoile"/></svg>
+                    </div>
+                    <div>
+                        <p data-cms="boutique.texte">Au 36 rue Nicolas Oresme, je sélectionne pour vous des vêtements, des jouets et des livres d’occasion pour les tout-petits. Chaque article est trié, vérifié et présenté propre et complet. Vous voyez, vous touchez, et vous repartez tout de suite.</p>
+                        <ul class="atouts" data-cms-liste="boutique.points">
+                            <li><img src="./assets/img/pictos-heart.png" alt=""><span><b>Des grandes marques</b> à petit prix, de −30 % à −80 %</span></li>
+                            <li><img src="./assets/img/pictos-refresh.png" alt=""><span><b>Rachat immédiat</b> des affaires devenues trop petites</span></li>
+                            <li><img src="./assets/img/pictos-leaf.png" alt=""><span><b>Des créations de créatrices locales</b>, pièces uniques à offrir</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MES PETITS TRÉSORS -->
+        <section id="mes-tresors" class="bg-clair">
+            <div class="container">
+                <h2 data-cms="tresors.titre">Mes petits trésors</h2>
+                <p class="intro" data-cms="tresors.intro">Des vêtements, des jouets et des livres d’occasion, que je choisis avec soin pour le bonheur des petits.</p>
+                <div class="grid-3 cartes">
+                    <article class="carte">
+                        <img data-cms-img="vetements.carte_image" data-cms-alt="vetements.carte_alt" src="./assets/img/photos/offre-vetements.jpg" alt="Vêtements d’enfant colorés sur un portant en bois">
+                        <div class="line">
+                            <h3 data-cms="vetements.titre">Vêtements</h3>
+                            <span class="tag blue" data-cms="vetements.ages">De 0 à 3 ans</span>
+                        </div>
+                        <a href="#vetements">Voir les vêtements →</a>
+                    </article>
+                    <article class="carte">
+                        <img data-cms-img="jouets.carte_image" data-cms-alt="jouets.carte_alt" src="./assets/img/photos/offre-jouets.jpg" alt="Peluches, boulier et jouets colorés">
+                        <div class="line">
+                            <h3 data-cms="jouets.titre">Jouets</h3>
+                            <span class="tag yellow" data-cms="jouets.ages">Jusqu’à 5 ans</span>
+                        </div>
+                        <a href="#jouets">Voir les jouets →</a>
+                    </article>
+                    <article class="carte">
+                        <img data-cms-img="livres.carte_image" data-cms-alt="livres.carte_alt" src="./assets/img/photos/offre-livres.jpg" alt="Livres pour tout-petits posés sur un parquet">
+                        <div class="line">
+                            <h3 data-cms="livres.titre">Livres</h3>
+                            <span class="tag pink" data-cms="livres.ages">Jusqu’au CP</span>
+                        </div>
+                        <a href="#livres">Voir les livres →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- LES MARQUES (bandeau qui défile) -->
+        <section id="marques" class="bg-marron" aria-labelledby="titre-marques">
+            <div class="container">
+                <h2 id="titre-marques" data-cms="marques.titre">Les marques que vous trouverez en boutique</h2>
+                <p class="intro" data-cms="marques.intro">Des grandes marques de qualité, à une fraction du prix du neuf.</p>
+            </div>
+            <div class="slider">
+                <ul class="slider-piste" data-cms-liste="marques.logos">
+                    <li><img src="./assets/img/marques/petit-bateau.png" alt="Petit Bateau"></li>
+                    <li><img src="./assets/img/marques/jacadi.png" alt="Jacadi"></li>
+                    <li><img src="./assets/img/marques/tape-a-loeil.png" alt="Tape à l’œil"></li>
+                    <li><img src="./assets/img/marques/tartine-et-chocolat.png" alt="Tartine et Chocolat"></li>
+                    <li><img src="./assets/img/marques/vertbaudet.png" alt="Vertbaudet"></li>
+                    <!-- Copie de la liste pour que le défilement tourne sans coupure -->
+                    <li aria-hidden="true"><img src="./assets/img/marques/petit-bateau.png" alt=""></li>
+                    <li aria-hidden="true"><img src="./assets/img/marques/jacadi.png" alt=""></li>
+                    <li aria-hidden="true"><img src="./assets/img/marques/tape-a-loeil.png" alt=""></li>
+                    <li aria-hidden="true"><img src="./assets/img/marques/tartine-et-chocolat.png" alt=""></li>
+                    <li aria-hidden="true"><img src="./assets/img/marques/vertbaudet.png" alt=""></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- VÊTEMENTS -->
+        <section id="vetements" class="bg-clair univers">
+            <div class="container">
+                <div class="line titre">
+                    <img class="icon" src="./assets/img/body.png" alt="">
+                    <h2 data-cms="vetements.titre">Vêtements</h2>
+                    <span class="tag blue" data-cms="vetements.ages">De 0 à 3 ans</span>
+                </div>
+                <p class="intro" data-cms="vetements.intro">Des grandes marques de qualité, que je trie et contrôle une par une. Les tailles changent vite : je renouvelle le stock chaque semaine.</p>
+                <div class="grid-4 produits" data-cms-liste="vetements.articles">
+                    <svg class="etoile e-vetements" aria-hidden="true"><use href="#etoile"/></svg>
+                    <div><img src="./assets/img/photos/bodies.jpg" alt="Bébé endormi en body blanc"><p class="nom">Bodies et pyjamas</p><p class="age">0–24 mois</p></div>
+                    <div><img src="./assets/img/photos/ensembles.jpg" alt="Petite fille en robe en jean et legging à pois"><p class="nom">Ensembles</p><p class="age">3–36 mois</p></div>
+                    <div><img src="./assets/img/photos/manteaux.jpg" alt="Enfant en manteau, bonnet et écharpe dans les feuilles d’automne"><p class="nom">Manteaux</p><p class="age">6–36 mois</p></div>
+                    <div><img src="./assets/img/photos/accessoires.jpg" alt="Enfant qui rit sous un bonnet et une écharpe en laine verte"><p class="nom">Accessoires</p><p class="age">Bonnets, chaussons</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JOUETS -->
+        <section id="jouets" class="bg-creme univers">
+            <div class="container">
+                <div class="line titre">
+                    <img class="icon" src="./assets/img/voiture.png" alt="">
+                    <h2 data-cms="jouets.titre">Jouets</h2>
+                    <span class="tag yellow" data-cms="jouets.ages">Jusqu’à 5 ans</span>
+                </div>
+                <p class="intro" data-cms="jouets.intro">Des jouets complets et propres, beaucoup en bois. En hiver, ce sont mes meilleures ventes !</p>
+                <div class="grid-4 produits" data-cms-liste="jouets.articles">
+                    <div><img src="./assets/img/photos/eveil.jpg" alt="Main de bébé qui attrape un jouet d’éveil suspendu"><p class="nom">Jouets d’éveil</p><p class="age">0–18 mois</p></div>
+                    <div><img src="./assets/img/photos/peluches.jpg" alt="Caisse en bois remplie de peluches"><p class="nom">Peluches</p><p class="age">Tout âge</p></div>
+                    <div><img src="./assets/img/photos/construction.jpg" alt="Enfant qui empile des blocs en bois colorés"><p class="nom">Jeux de construction</p><p class="age">2–5 ans</p></div>
+                    <div><img src="./assets/img/photos/jeux-societe.jpg" alt="Enfant qui joue à un jeu de cueillette de cerises"><p class="nom">Jeux de société</p><p class="age">3–5 ans</p></div>
+                </div>
+            </div>
+            <svg class="etoile e-jouets" aria-hidden="true"><use href="#etoile"/></svg>
+        </section>
+
+        <!-- LIVRES -->
+        <section id="livres" class="bg-clair univers">
+            <div class="container">
+                <div class="line titre">
+                    <img class="icon" src="./assets/img/livre.png" alt="">
+                    <h2 data-cms="livres.titre">Livres</h2>
+                    <span class="tag pink" data-cms="livres.ages">Jusqu’au CP</span>
+                </div>
+                <p class="intro" data-cms="livres.intro">Des livres en bon état pour accompagner chaque âge, des premiers imagiers aux premières lectures.</p>
+                <div class="grid-4 produits" data-cms-liste="livres.articles">
+                    <div><img src="./assets/img/photos/livres-eveil.jpg" alt="Bébé qui tourne les pages d’un livre en tissu"><p class="nom">Livres d’éveil</p><p class="age">0–2 ans</p></div>
+                    <div><img src="./assets/img/photos/albums.jpg" alt="Enfants qui lisent des albums illustrés"><p class="nom">Albums illustrés</p><p class="age">2–6 ans</p></div>
+                    <div><img src="./assets/img/photos/contes.jpg" alt="Livres de contes classiques posés sur une table"><p class="nom">Contes</p><p class="age">3–6 ans</p></div>
+                    <div><img src="./assets/img/photos/premieres-lectures.jpg" alt="Albums pour enfants rangés sur une étagère"><p class="nom">Premières lectures</p><p class="age">5–7 ans</p></div>
+                </div>
+            </div>
+            <svg class="etoile e-livres" aria-hidden="true"><use href="#etoile"/></svg>
+        </section>
+
+        <!-- INFOS PRATIQUES -->
+        <section id="infos-pratiques" class="bg-creme">
+            <svg class="etoile e-infos" aria-hidden="true"><use href="#etoile"/></svg>
+            <div class="container">
+                <div class="infos-titre">
+                    <h2 data-cms="infos.titre">Passez me voir !</h2>
+                    <p data-cms="infos.texte">Je vous accueille du lundi au samedi, et je réponds aussi par téléphone et sur Instagram.</p>
+                </div>
+                <div class="grid-2 infos">
+                    <div class="plan">
+                        <svg viewBox="0 0 600 760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Plan d’accès : 36 rue Nicolas Oresme, quartier Beaulieu, Caen">
+                            <rect width="600" height="760" fill="#F3ECDF"/>
+                            <g stroke="#fff" stroke-width="24" fill="none" stroke-linecap="round">
+                                <path d="M-20 400 C150 370 360 440 620 350"/>
+                                <path d="M200 -20 L270 780"/>
+                                <path d="M450 -20 L400 780"/>
+                                <path d="M-20 150 L620 190"/>
+                            </g>
+                            <rect x="40" y="200" width="120" height="120" rx="16" fill="#CFE3F0"/>
+                            <rect x="300" y="440" width="70" height="120" rx="16" fill="#F6DFA6"/>
+                            <circle cx="530" cy="70" r="40" fill="#D6E6C9"/>
+                            <rect x="40" y="440" width="150" height="90" rx="16" fill="#E6DCCB"/>
+                            <text x="30" y="372" font-size="17" fill="#4C3629" font-family="DM Sans, sans-serif" transform="rotate(-4 30 372)">Rue Nicolas Oresme</text>
+                            <text x="285" y="116" font-size="28" font-weight="700" fill="#4C3629" font-family="DM Sans, sans-serif">Beaulieu</text>
+                            <g transform="translate(330 330)">
+                                <path d="M0 56S-30 26-30 5a30 30 0 0 1 60 0C30 26 0 56 0 56Z" fill="#4C3629"/>
+                                <circle cx="0" cy="5" r="11" fill="#FCC556"/>
+                            </g>
+                        </svg>
+                        <div class="adresse">
+                            <p><b data-cms="infos.adresse">36 rue Nicolas Oresme</b><br><span data-cms="infos.ville">14000 Caen · quartier Beaulieu</span></p>
+                            <a data-cms-itineraire href="https://maps.google.com/?q=36+rue+Nicolas+Oresme+14000+Caen" target="_blank" rel="noopener">Itinéraire →</a>
+                        </div>
+                    </div>
+                    <div class="boxes">
+                        <div class="box">
+                            <h3><span class="picto blue"><img src="./assets/img/pictos-clock.png" alt=""></span>Horaires</h3>
+                            <dl class="horaires" data-cms-liste="infos.horaires">
+                                <div><dt>Lundi</dt><dd>14h – 18h</dd></div>
+                                <div><dt>Mardi</dt><dd>10h – 18h</dd></div>
+                                <div><dt>Mercredi</dt><dd>10h – 17h</dd></div>
+                                <div><dt>Jeudi</dt><dd>10h – 18h</dd></div>
+                                <div><dt>Vendredi</dt><dd>10h – 18h</dd></div>
+                                <div><dt>Samedi</dt><dd>10h – 14h</dd></div>
+                                <div class="ferme"><dt>Dimanche</dt><dd>Fermé</dd></div>
+                            </dl>
+                        </div>
+                        <div class="box" id="contact">
+                            <h3><span class="picto yellow"><img src="./assets/img/pictos-phone.png" alt=""></span>Me contacter</h3>
+                            <p><a data-cms-tel="infos.telephone" href="tel:+33673846105">06 73 84 61 05</a></p>
+                            <p><a data-cms-mail="infos.email" href="mailto:lespetitstresors@gmail.com">lespetitstresors@gmail.com</a></p>
+                            <p class="last"><a data-cms-instagram href="https://www.instagram.com/lespetitstresorscaen/" target="_blank" rel="noopener">Instagram · @lespetitstresorscaen</a></p>
+                            <a data-cms-mail-btn href="mailto:lespetitstresors@gmail.com" class="btn">M’écrire un message</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <img class="logo" src="./assets/img/logo_sans_baseline_beige.png" alt="Les petits trésors">
+            <p>© 2026 Les petits trésors · <a href="./mentions-legales.html">Mentions légales</a></p>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+    <!-- Contenu modifiable avec Decap CMS (/admin) -->
+    <script src="./assets/js/contenu.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Configuration Netlify : le site est publié depuis la racine du dépôt
+[build]
+  publish = "."
+  command = ""
+
+# Mise en cache longue des polices et images
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Le contenu modifié avec Decap doit s'afficher tout de suite
+[[headers]]
+  for = "/assets/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
